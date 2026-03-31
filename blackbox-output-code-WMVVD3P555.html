@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Without Investment Work - 100% Trusted</title>
+</head>
+<body style="margin:0;padding:20px;font-family:Arial;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);min-height:100vh;display:flex;align-items:center;justify-content:center;">
+    
+    <div style="background:white;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,0.1);max-width:450px;width:100%;overflow:hidden;">
+        
+        <!-- Header -->
+        <div style="background:linear-gradient(45deg,#ff6b6b,#feca57);padding:30px;text-align:center;color:white;">
+            <h1 style="font-size:28px;margin:0 0 10px 0;">💰 Without Investment Work</h1>
+            <p style="font-size:18px;margin:0 0 10px 0;opacity:0.9;">100% Trusted & Guaranteed Income</p>
+            <div style="background:#28a745;color:white;padding:8px 20px;border-radius:25px;font-size:14px;font-weight:bold;display:inline-block;">✅ 100% TRUSTED</div>
+        </div>
+
+        <!-- Photo Section - NEW PHOTO ADDED -->
+        <div style="text-align:center;padding:25px;background:#f8f9fa;">
+            <img src="https://ibb.co/KjMJqqK1" alt="SAFIKURAHMAN" style="width:140px;height:140px;border-radius:50%;object-fit:cover;border:6px solid #ff6b6b;margin-bottom:15px;box-shadow:0 10px 25px rgba(255,107,107,0.3);" onerror="this.src='https://via.placeholder.com/140x140/ff6b6b/ffffff?text=SAFI';">
+            <div style="font-size:28px;font-weight:bold;color:#333;margin-bottom:10px;">SAFIKURAHMAN</div>
+            <div style="font-size:22px;color:#ff6b6b;font-weight:bold;">📞 6394897929</div>
+        </div>
+
+        <!-- Form -->
+        <div style="padding:30px;">
+            <form id="jobForm" style="display:flex;flex-direction:column;gap:20px;">
+                
+                <div>
+                    <label style="display:block;margin-bottom:8px;font-weight:bold;color:#333;font-size:15px;">👤 Full Name *</label>
+                    <input type="text" id="name" required style="width:100%;padding:15px;border:2px solid #ddd;border-radius:12px;font-size:16px;box-sizing:border-box;background:#f8f9fa;">
+                </div>
+
+                <div>
+                    <label style="display:block;margin-bottom:8px;font-weight:bold;color:#333;font-size:15px;">📱 WhatsApp Number *</label>
+                    <input type="tel" id="whatsapp" placeholder="Enter your number" required style="width:100%;padding:15px;border:2px solid #ddd;border-radius:12px;font-size:16px;box-sizing:border-box;background:#f8f9fa;">
+                </div>
+
+                <div>
+                    <label style="display:block;margin-bottom:8px;font-weight:bold;color:#333;font-size:15px;">📧 Email (Optional)</label>
+                    <input type="email" id="email" placeholder="your.email@gmail.com" style="width:100%;padding:15px;border:2px solid #ddd;border-radius:12px;font-size:16px;box-sizing:border-box;background:#f8f9fa;">
+                </div>
+
+                <div>
+                    <label style="display:block;margin-bottom:8px;font-weight:bold;color:#333;font-size:15px;">🎓 Qualification</label>
+                    <select id="qualification" style="width:100%;padding:15px;border:2px solid #ddd;border-radius:12px;font-size:16px;box-sizing:border-box;background:#f8f9fa;">
+                        <option value="">Select Qualification</option>
+                        <option value="10th">10th Pass</option>
+                        <option value="12th">12th Pass</option>
+                        <option value="graduate">Graduate</option>
+                        <option value="postgraduate">Post Graduate</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <button type="submit" style="width:100%;padding:20px;background:linear-gradient(45deg,#25D366,#128C7E);color:white;border:none;border-radius:12px;font-size:18px;font-weight:bold;cursor:pointer;text-transform:uppercase;letter-spacing:1px;box-shadow:0 5px 15px rgba(37,211,102,0.4);">🚀 Apply Now - Connect WhatsApp</button>
+            </form>
+            
+            <div id="successMsg" style="display:none;background:#d4edda;color:#155724;padding:20px;border-radius:12px;text-align:center;margin-top:20px;font-weight:bold;border:2px solid #c3e6cb;">✅ Form Submitted! WhatsApp खुल रहा है...</div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('jobForm').onsubmit = function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const whatsapp = document.getElementById('whatsapp').value;
+            const email = document.getElementById('email').value || 'Not provided';
+            const qualification = document.getElementById('qualification').value || 'Not specified';
+            
+            const message = `🎉 *NEW JOB APPLICATION RECEIVED* 🎉
+
+👤 *Name:* ${name}
+📱 *WhatsApp:* ${whatsapp}
+📧 *Email:* ${email}
+🎓 *Qualification:* ${qualification}
+
+💰 *Without Investment Work Application*
+✅ 100% Trusted - SAFIKURAHMAN
+📞 Contact: 6394897929`;
+
+            const whatsappUrl = `https://wa.me/919394897929?text=${encodeURIComponent(message)}`;
+            
+            document.getElementById('successMsg').style.display = 'block';
+            document.querySelector('button[type=submit]').innerText = '✅ Sent Successfully!';
+            
+            setTimeout(() => {
+                window.open(whatsappUrl, '_blank');
+            }, 1200);
+        }
+    </script>
+</body>
+</html>
